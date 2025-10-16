@@ -1,0 +1,137 @@
+
+
+
+
+
+
+
+
+
+#percentage {
+  color: #000; /* Set text color to white */
+  font-size: 1.1rem;
+  //text-shadow: 2px 2px 4px #000000;
+  //background-color: #D3D3D3;
+ // margin: 0.5rem;
+ animation: raindrop 4s ease-in-out infinite;
+ font-weight: bold;
+}
+@keyframes raindrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(1);
+  }
+}
+
+#MegaDiv {
+  border: 0.2px solid #000000;
+  height: 170px;
+  width: 300px;
+  padding-bottom:2px;
+  background: #fcfcfc;
+  box-shadow: inset 0 0 20px #222;
+  display: flex;
+  justify-content: center;
+  background-color: #808080;
+ //background-image: linear-gradient(45deg, rgba(255,255,255,0.15) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.15) 50%, rgba(255,255,255,0.15) 75%, transparent 75%, transparent),
+   //                 url('bg 2 chanel.jpg');
+  
+   background-color: #add8e6;  
+background-size: 0px 30px, cover; /* adjust the size of the stripes and cover the div with the image */
+  /* animation: daydream 10s infinite; */
+  align-items: center;
+  flex-direction: column;
+  margin-top: 20px;
+  margin-left: 685px;
+  border-radius: 20px;
+  /* box-shadow: 0 0 0 4px white, 0 0 0 6px black; */
+}
+
+ .box__face {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: #fcfcfc;
+        box-shadow: inset 0 0 20px #222;
+      }
+
+ /*@keyframes daydream {
+        0% {
+          background-color:#595959;
+        }
+        25% {
+          background-color: #7f7f7f;
+        }
+        50% {
+          background-color: #a5a5a5;
+        }
+        75% {
+          background-color: #cccccc;
+        }
+        100% {
+          background-color: #f2f2f2;
+        }
+      }*/
+
+#clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  width: 200px;
+  height: 50px;
+}
+
+#hour,
+#minute,
+#second {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #222;
+   background: #fcfcfc;
+   box-shadow: inset 0 0 20px #222;
+  //position:absolute;	
+  
+}
+
+#loading-bar-container {
+  width: 60%;
+  //border: 3px solid #ccc;
+  background-color: #000000;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#loading-bar {
+  height: 10px;
+  width: 0%;
+  background-color: #D3D3D3; /* platinum */
+  background-image: linear-gradient(to right, #D3D3D3, #D3D3D3);
+  box-shadow: 0px 0px 10px rgba(211, 211, 211, 0.5);
+  border-radius: 5px;
+}
+
+#loading-bar[data-percentage="25"] {
+  background-color: #FFFF00; /* yellow */
+  background-image: linear-gradient(to right, #FFFF00, #FFFF00);
+  box-shadow: 0px 0px 10px rgba(255, 255, 0, 0.5);
+}
+
+#loading-bar[data-percentage="50"] {
+  background-color: #FF0000; /* red */
+  background-image: linear-gradient(to right, #FF0000, #FF0000);
+  box-shadow: 0px 0px 10px rgba(255, 0, 0, 0.5);
+}
+
+#loading-bar[data-percentage="75"] {
+  background-color: #ffffff; /* green */
+  background-image: linear-gradient(to right, #00FF00, #33CC33);
+  box-shadow: 0px 0px 10px rgba(0, 255, 0, 0.5);
+}
